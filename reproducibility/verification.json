@@ -1,0 +1,9 @@
+{
+  "test_partition": "CIC adaptation features",
+  "test_records": 256,
+  "fresh_interpreter": true,
+  "feature_max_error": 1.8104910850524902e-06,
+  "probability_max_error": 3.466275977359601e-07,
+  "passed": true,
+  "holdout_accessed": false
+}
