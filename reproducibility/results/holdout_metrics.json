@@ -1,0 +1,13 @@
+{
+  "Holdout_Records": 20000,
+  "Attack_Records": 2417,
+  "Multiclass_Macro_F1": 0.5459681595890697,
+  "Binary_PR_AUC": 0.947812987083403,
+  "Binary_ROC_AUC": 0.9771463489283089,
+  "Exact_Attack_Type_Accuracy": 0.9176665287546545,
+  "Correct_Attack_Type_Predictions": 2218,
+  "Alert_Budget_Records": 2500,
+  "Attacks_Found_At_Budget": 2264,
+  "Precision_At_Budget": 0.9056,
+  "Recall_At_Budget": 0.936698386429458
+}

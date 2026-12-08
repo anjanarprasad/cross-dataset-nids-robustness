@@ -1,0 +1,4 @@
+Representation,Maximum_Absolute_Error,Mean_Absolute_Error,Allclose
+Flow features (43D),0.0,0.0,True
+Neural features (32D),2.86102294921875e-06,1.5150519274484963e-07,True
+Hybrid features (75D),2.86102294921875e-06,6.464221557113584e-08,True

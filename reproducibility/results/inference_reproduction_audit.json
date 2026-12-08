@@ -1,0 +1,17 @@
+{
+  "records": 20000,
+  "raw_features": 41,
+  "flow_features": 43,
+  "neural_features": 32,
+  "classifier_features": 75,
+  "prediction_agreement": 1.0,
+  "different_predictions": 0,
+  "maximum_attack_score_error": 8.627856971088477e-07,
+  "mean_attack_score_error": 2.53520172747588e-08,
+  "execution_seconds": 0.14492949100008445,
+  "models_retrained": false,
+  "scalers_refitted": false,
+  "labels_used_for_inference": false,
+  "saved_features_used_for_inference": false,
+  "backend": "ONNX Runtime CPU"
+}

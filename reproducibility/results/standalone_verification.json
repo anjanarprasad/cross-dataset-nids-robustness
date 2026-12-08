@@ -1,0 +1,14 @@
+{
+  "Standalone_Process": true,
+  "Holdout_SHA256_Verified": true,
+  "Records_Evaluated": 20000,
+  "Metrics_Verified": 11,
+  "All_Metrics_Passed": true,
+  "Prediction_Agreement": 1.0,
+  "Maximum_Attack_Score_Error": 8.627856971088477e-07,
+  "Mean_Attack_Score_Error": 2.5352017251110123e-08,
+  "Models_Retrained": false,
+  "Preprocessing_Refitted": false,
+  "Saved_Predictions_Used_For_Inference": false,
+  "Full_Dataset_Selection_Rerun": false
+}
