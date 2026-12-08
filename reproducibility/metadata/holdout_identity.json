@@ -1,0 +1,10 @@
+{
+  "filename": "cell_44O_unseen_CIC_holdout.csv",
+  "sha256": "dcd80de1212a345a719e9b5fd1c940ddfba3dd89d99f2e4cf5c3d78166bcf670",
+  "expected_records": 20000,
+  "expected_unique_signatures": 20000,
+  "expected_previous_sample_records": 100154,
+  "expected_previous_unique_signatures": 99715,
+  "expected_full_dataset_records": 18893708,
+  "expected_excluded_matching_rows": 255068
+}

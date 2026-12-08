@@ -1,0 +1,172 @@
+{
+  "project": "CSC786 Cross-Dataset NIDS Robustness and Efficiency",
+  "experimental_design": "Source-trained neural representation with feedback-assisted target-domain adaptation",
+  "source_dataset": "NF-UNSW-NB15-v2",
+  "target_dataset": "NF-CSE-CIC-IDS2018-v2",
+  "holdout_records": 20000,
+  "holdout_macro_f1": 0.5459681595890697,
+  "holdout_binary_pr_auc": 0.9478130311243463,
+  "holdout_scope": "Previously unused feature-distinct records from the same CIC corpus",
+  "model_features": [
+    "L4_SRC_PORT",
+    "L4_DST_PORT",
+    "PROTOCOL",
+    "L7_PROTO",
+    "IN_BYTES",
+    "IN_PKTS",
+    "OUT_BYTES",
+    "OUT_PKTS",
+    "TCP_FLAGS",
+    "CLIENT_TCP_FLAGS",
+    "SERVER_TCP_FLAGS",
+    "FLOW_DURATION_MILLISECONDS",
+    "DURATION_IN",
+    "DURATION_OUT",
+    "LONGEST_FLOW_PKT",
+    "SHORTEST_FLOW_PKT",
+    "MIN_IP_PKT_LEN",
+    "MAX_IP_PKT_LEN",
+    "SRC_TO_DST_SECOND_BYTES",
+    "DST_TO_SRC_SECOND_BYTES",
+    "RETRANSMITTED_IN_BYTES",
+    "RETRANSMITTED_IN_PKTS",
+    "RETRANSMITTED_OUT_BYTES",
+    "RETRANSMITTED_OUT_PKTS",
+    "SRC_TO_DST_AVG_THROUGHPUT",
+    "DST_TO_SRC_AVG_THROUGHPUT",
+    "NUM_PKTS_UP_TO_128_BYTES",
+    "NUM_PKTS_128_TO_256_BYTES",
+    "NUM_PKTS_256_TO_512_BYTES",
+    "NUM_PKTS_512_TO_1024_BYTES",
+    "NUM_PKTS_1024_TO_1514_BYTES",
+    "ICMP_TYPE",
+    "ICMP_IPV4_TYPE",
+    "DNS_QUERY_ID",
+    "DNS_QUERY_TYPE",
+    "DNS_TTL_ANSWER",
+    "FTP_COMMAND_RET_CODE",
+    "FE_LOG_TOTAL_BYTES",
+    "FE_LOG_TOTAL_PKTS",
+    "FE_BYTE_ASYMMETRY",
+    "FE_PKT_ASYMMETRY",
+    "FE_LOG_AVG_PKT_SIZE",
+    "FE_LOG_DURATION"
+  ],
+  "neural_embedding_dimensions": 32,
+  "final_classifier_dimensions": 75,
+  "model_selection": "Frozen seed-51 diversity-aware RL classifier",
+  "adaptation": "Uses verified target-domain training labels; not a zero-shot evaluation",
+  "python_version": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "torch_threads": 1,
+  "package_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "torch": "2.14.1+cpu",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "psutil": "5.9.5",
+    "threadpoolctl": "3.7.0"
+  },
+  "artifacts": [
+    {
+      "File": "cell_44C_multiclass_source.pt",
+      "Exists": true,
+      "Size_Bytes": 48437,
+      "SHA256": "4ac38ccf05f621879b0ee478fc8c6fbfaff116f933532fbcb9af3e8b2f33f09b"
+    },
+    {
+      "File": "cell_44N_frozen_classifier.joblib",
+      "Exists": true,
+      "Size_Bytes": 8591,
+      "SHA256": "aa824cee4c87c6fe9d1a7f781950a525bb655364b27acf53437c325fd3b77bc4"
+    },
+    {
+      "File": "cell_44Q_source_fitted_safe_scaler.joblib",
+      "Exists": true,
+      "Size_Bytes": 1631,
+      "SHA256": "5cbc1da2d4342e7d168e7f2afe251574bfe76b4f711d5d554ff6961d3074436d"
+    },
+    {
+      "File": "cell_44N_frozen_protocol.json",
+      "Exists": true,
+      "Size_Bytes": 2277,
+      "SHA256": "5cab03a2c41c2a845a7f6e49803ad8cafb95cc7865c337512e0b5d688396675e"
+    },
+    {
+      "File": "cell_44Q_preprocessing_metadata.json",
+      "Exists": true,
+      "Size_Bytes": 1653,
+      "SHA256": "2da2f6c693f136cd2e32168b25e9f91b568dcdc3ca88114b81fde4f07c8573ce"
+    },
+    {
+      "File": "cell_44R_holdout_summary.json",
+      "Exists": true,
+      "Size_Bytes": 809,
+      "SHA256": "0490c432aabf59ee3c3e044f1b51702cef5f7b9be88033ba783c5e88a628a898"
+    },
+    {
+      "File": "cell_44R_category_results.csv",
+      "Exists": true,
+      "Size_Bytes": 928,
+      "SHA256": "ecf4b8dc358980eb5d1b4d0ec0109e90324e22eb8a13773c13a30f9cc6300210"
+    },
+    {
+      "File": "cell_44S_latency_summary.csv",
+      "Exists": true,
+      "Size_Bytes": 481,
+      "SHA256": "ce8db74d081865797467fbddeb1aab5f32ae091b75067d31e5465c0847e1de30"
+    },
+    {
+      "File": "cell_44T_FP32_neural.pt",
+      "Exists": true,
+      "Size_Bytes": 46909,
+      "SHA256": "acf5c66a76f099c6ba99888559a0da9ea8f06c360bae2a615d2855744773a5b0"
+    },
+    {
+      "File": "cell_44T_INT8_neural.pt",
+      "Exists": true,
+      "Size_Bytes": 20513,
+      "SHA256": "039d001ac31e73e7beb46eadc43e8350af6aa06dda191aeb6be964434de9b869"
+    },
+    {
+      "File": "cell_44T_quant_accuracy.csv",
+      "Exists": true,
+      "Size_Bytes": 180,
+      "SHA256": "27f43dcb83fcf7f4eeaac3f1d43f88185c4648a516e9ecb31822cba140572d8a"
+    },
+    {
+      "File": "cell_44T_quant_latency.csv",
+      "Exists": true,
+      "Size_Bytes": 691,
+      "SHA256": "a8f4cf08a20dddf098a488cc1660a3067e3228e3c649aeb381a77247b2d837eb"
+    },
+    {
+      "File": "cell_44U_fp32_encoder.onnx",
+      "Exists": true,
+      "Size_Bytes": 22881,
+      "SHA256": "323e390ef27524839684eda124e200946d4aba9c63aaec79b8541adb5834cafb"
+    },
+    {
+      "File": "cell_44U_onnx_benchmark.csv",
+      "Exists": true,
+      "Size_Bytes": 846,
+      "SHA256": "eec4ac7e5f194f3cbc2151d227ebe45c57db1856bfb2fc319a8102a990592a62"
+    },
+    {
+      "File": "cell_44V_memory_results.csv",
+      "Exists": true,
+      "Size_Bytes": 466,
+      "SHA256": "bd37559f16ca55f772da7ed73fc0f7275853e0811430c9272698ec6523401b18"
+    }
+  ],
+  "limitations": [
+    "Holdout originates from the same CIC corpus",
+    "Target-domain labels were used for adaptation",
+    "Unsupported rare attack categories remain",
+    "Runtime measurements are Colab-specific",
+    "Memory values are shared-process estimates"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "Python": "3.13.18",
+  "Platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "Processor": "x86_64",
+  "Dependencies": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.6.0",
+    "onnxruntime": "1.32.0"
+  },
+  "Inference_Backend": "ONNX Runtime CPU",
+  "ONNX_Intra_Op_Threads": 1,
+  "ONNX_Inter_Op_Threads": 1
+}

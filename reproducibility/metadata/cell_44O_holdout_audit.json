@@ -1,0 +1,15 @@
+{
+  "source_file": "/content/drive/MyDrive/datanew/NF-CSE-CIC-IDS2018-v2.csv",
+  "holdout_file": "/content/drive/MyDrive/datanew/a4_analysis/cell_44O_unseen_CIC_holdout.csv",
+  "raw_rows_scanned": 18893708,
+  "chunks_scanned": 252,
+  "previously_used_sample_rows": 100154,
+  "known_signatures": 99715,
+  "raw_rows_matching_known_signatures": 255068,
+  "holdout_records": 20000,
+  "overlap_with_known_signatures": 0,
+  "sampling": "Deterministic feature-hash priority; no label-based selection",
+  "fingerprint": "41 raw numeric features; float64; nonfinite replacement; 6-decimal rounding",
+  "evaluation_status": "NOT EVALUATED",
+  "limitation": "Unseen CIC records from the same corpus; not an independent collection campaign or separate target dataset."
+}
